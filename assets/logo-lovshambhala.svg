@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Logo de LovShambhala">
+  <rect width="800" height="800" fill="#F3EBDD"/>
+  <g>
+    <path d="M 295 265 A 105 105 0 0 1 505 265" fill="none" stroke="#C5A568" stroke-width="10" stroke-linecap="round"/>
+    <line x1="522.2" y1="220.5" x2="559.7" y2="206.9" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="499.6" y1="181.4" x2="530.2" y2="155.7" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="465.0" y1="152.4" x2="485.0" y2="117.8" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="422.6" y1="137.0" x2="429.5" y2="97.6" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="377.4" y1="137.0" x2="370.5" y2="97.6" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="335.0" y1="152.4" x2="315.0" y2="117.8" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="300.4" y1="181.4" x2="269.8" y2="155.7" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <line x1="277.8" y1="220.5" x2="240.3" y2="206.9" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+    <polygon points="60,520 240,340 320,420 430,300 530,410 640,330 740,520" fill="#A9BFA8"/>
+    <polygon points="60,520 270,395 350,455 470,360 560,445 660,395 740,520" fill="#879987"/>
+    <path d="M 400 560 Q 426.0 487.5 400 415 Q 374.0 487.5 400 560 Z" fill="#F3EBDD" stroke="#C5A568" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 400 560 Q 385.5 490.0 330 445 Q 344.5 515.0 400 560 Z" fill="#F3EBDD" stroke="#C5A568" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 400 560 Q 455.5 515.0 470 445 Q 414.5 490.0 400 560 Z" fill="#F3EBDD" stroke="#C5A568" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 400 560 Q 345.3 510.1 272 500 Q 326.7 549.9 400 560 Z" fill="#F3EBDD" stroke="#C5A568" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 400 560 Q 473.3 549.9 528 500 Q 454.7 510.1 400 560 Z" fill="#F3EBDD" stroke="#C5A568" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M 255 545 Q 400 600 545 545" fill="none" stroke="#C5A568" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="700" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="66" fill="#4A5D4E" letter-spacing="1">LovShambhala</text>
+</svg>
